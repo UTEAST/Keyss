@@ -9,8 +9,28 @@ Secure Flask file server with password-protected folders, MD5 authentication, an
 
 ## 🚀 One-Line Install (Global)
 ```bash
-git clone https://github.com/UTEAST/keysss-file-server && cd keysss-file-server && pip install flask && chmod +x keyss && mv keyss $PREFIX/bin/
+git clone https://github.com/UTEAST/Keyss.git && cd Keyss && pip install flask && chmod +x keyss && mv keyss $PREFIX/bin/
 ```
+---
+
+## 📁 Change Main Directory
+
+Open the editor 
+```bash
+nano Keys.py
+```
+Then change the directory path:
+
+Default-
+
+BASE_FOLDER = "/storage/emulated/0/"
+
+Change it to your folder's path 
+
+Example:
+
+BASE_FOLDER = "/sdcard/Download"
+
 ---
 
 ## ▶️ Start Server
@@ -50,15 +70,16 @@ It uses MD5 hash encryption 🔐
 🛠️ Step 1: Install md5hasherut
 
 Run:
-
+```bash
 git clone https://github.com/UTEAST/Md5hasherut.git && chmod +x Md5hasherut/md5hashgen.py && mv Md5hasherut/md5hashgen.py $PREFIX/bin/md5hasher && rm -rf Md5hasherut
-
+```
 ---
 
 ⚡ Step 2: Generate Your Password Hash
-
+Paste📋:
+```bash
 md5hasher
-
+```
 Enter your password → it will output MD5 hash.
 
 ---
@@ -67,7 +88,7 @@ Enter your password → it will output MD5 hash.
 
 Open config:
 
-nano app.py
+nano Keys.py
 
 Find:
 
@@ -83,21 +104,15 @@ Your new password is now active 🔐
 
 ---
 
-## 📁 Change Main Directory
 
-Default:
-
-BASE_FOLDER = "/storage/emulated/0/"
-
-Change it to your folder's path 
-
-Example:
-
-BASE_FOLDER = "/sdcard/Download"
 
 ---
-
-## 🔒 Change Protected Folder
+## 🔐Change Protected Folder
+Open the editor 
+```badh
+nano Keys.py
+```
+change the default folder name to your folders name 
 
 Default:
 
